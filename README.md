@@ -193,3 +193,9 @@ Contributions are welcome! Please read our [CONTRIBUTING.md](CONTRIBUTING.md) an
 ---
 
 Thank you for your interest in HackJS and remember to star the repo!
+
+## License
+
+Copyright (c) 2026 karume-labs.
+
+This project is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0). See the [LICENSE](LICENSE) file for the full terms, including the restriction on AI training.
